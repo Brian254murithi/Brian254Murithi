@@ -1,7 +1,24 @@
-# 💫 Hi 👋, I'm Brian Murimi
-**A passionate Full Stack Software Developer || developing scalable || high-performance enterprise solutions.**
+<img align="left"  src="https://user-images.githubusercontent.com/65187002/144930161-2f783401-8d27-4fdf-a2f7-cc0ba32f1f1f.gif" width="21%" style="display:inline;"><img align="right" src="https://user-images.githubusercontent.com/65187002/144930161-2f783401-8d27-4fdf-a2f7-cc0ba32f1f1f.gif" width="21%" style="display:inline;">
 
-Email Me 👉 ✉️ **brianmurimi120@gmail.com** For Collaboration/Project or Anything Else. 😊😊
+<h1 align="center">Hi <img src="https://github.com/nixin72/nixin72/blob/master/wave.gif" height="50px"> I'm Brian Murimi</h1>
+
+<p align="center">
+  
+  <a href="https://github.com/kishankumar1328 /readme-typing-svg">
+    <img src="https://readme-typing-svg.herokuapp.com?font=Roboto&color=orange&size=40&center=true&vCenter=true&width=1000&height=100&lines=Welcome+to+my+GitHub+Account!👌;I+am+a+passionate+Full+Stack+Software+Developer;with+practical+experience;in+building;web+applications;using+modern+frontend+technologies.;Strong+Foundation+in;React-Based+Development;Software+architecture+(MVVM);And+Cloud-based+applications;Using+Firebase;Team+Player;Thank+You+For+Visiting+My+GitHub">
+  </a>
+</p>
+
+<img src="https://i.imgur.com/dBaSKWF.gif" height="20" width="100%">
+
+<div align="center">
+🥇 My Porfolio:
+</div>
+<p align="center">
+(https://brianmurimi-portfolio.netlify.app/))
+</p>
+
+<img src="https://media2.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif?cid=ecf05e47a0n3gi1bfqntqmob8g9aid1oyj2wr3ds3mg700bl&rid=giphy.gif" width ="25"> <b>Email Me 👉 ✉️ **brianmurimi120@gmail.com** For Collaboration/Project or Anything Else. 😊😊</b> <img src="https://media2.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif?cid=ecf05e47a0n3gi1bfqntqmob8g9aid1oyj2wr3ds3mg700bl&rid=giphy.gif" width ="25">
 
 - 🔭 **I’m currently working on:** Flexiable Funding Loan App
 - 🌱 **I’m currently learning:** Artificial Inteligence Course
@@ -10,7 +27,6 @@ Email Me 👉 ✉️ **brianmurimi120@gmail.com** For Collaboration/Project or A
 - 😄 **Pronouns:** BrianDev Sir
 - ⚡ **Fun fact:** I Love Tech and Tech Love Me
 
-  
 ## 🌐 Socials:
 [![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/Brayo Junior) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/ brayo_devstack) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/Brian (Murimi) Murithi) [![TikTok](https://img.shields.io/badge/TikTok-%23000000.svg?logo=TikTok&logoColor=white)](https://tiktok.com/@brayoju1) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/@Brian9099083291) [![Mastodon](https://img.shields.io/badge/-MASTODON-%232B90D9?logo=mastodon&logoColor=white)](https://mastodon.social/@Brian Murimi) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:brianmurimi120@gmail.com) 
 
